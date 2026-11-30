@@ -5,7 +5,7 @@ ICON_DIR = "/opt/donkr/public/assets/icons"
 os.makedirs(AVATAR_DIR, exist_ok=True)
 os.makedirs(ICON_DIR, exist_ok=True)
 
-# Helper to generate SVG Donkey Portrait
+
 def generate_donkey_svg(
     filename,
     bg_color,
