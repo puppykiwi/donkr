@@ -1,4 +1,4 @@
-# 🐴 Donkr — The #1 Dating App for Donkeys 🔥
+# 🐴 Donkr — The #1 Dating App for Donkeys
 
 > *"Swipe right on your dream Jack, Jenny, or Hinny. Because every donkey deserves someone who appreciates a 3 AM serenade."*
 
